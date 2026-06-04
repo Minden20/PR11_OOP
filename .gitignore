@@ -1,0 +1,10 @@
+/target/
+/data/
+*.mv.db
+*.trace.db
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.factorypath
